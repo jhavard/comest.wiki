@@ -1,0 +1,1 @@
+Need to decode the General Status Message.  It gives us the operational state (i.e. the volume coverage pattern) of a radar site in a very compact product... on the order of 245 bytes.  Fetch that, get VCP, and then when the VCP changes to a precipitation mode, expand to all products of interest.  Could also use it to control nexdown.
